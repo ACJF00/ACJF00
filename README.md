@@ -5,7 +5,7 @@ Développeur web & applicatif freelance à Montpellier (Hérault, Gard et à dis
 ## Ce que je fais
 
 - **Applications web & mobile** : React, Vue.js, Node.js, Capacitor, API — auteur de [Caneta](https://charlymuziotti.fr/projects/caneta/) (web, iOS, Android).
-- **Sites web sur mesure & refontes** : sites vitrines et e-commerce rapides (HTML/CSS/JS, Astro, Shopify ou thèmes WordPress/ACF sans page builder), à partir de 1 500 €.
+- **Sites web sur mesure & refontes** : sites vitrines et e-commerce rapides (HTML/CSS/JS, Astro, Shopify ou thèmes WordPress/ACF sans page builder, WooCommerce), à partir de 1 500 €.
 - **Renfort technique pour agences** : intégration Figma en marque blanche, reprise et maintenance WordPress (veille dès 29 € HT/mois, diagnostic 290 € HT), emails HTML (+100 emails dont Auchan, Guigoz, Nestlé, Vitagermine).
 - **Interfaces interactives & fiction** : écrans scriptés et manipulés en direct par les comédiens sur le tournage de [« Nouveau jour » (M6)](https://charlymuziotti.fr/expertise/ecrans-interfaces-tournage/).
 
